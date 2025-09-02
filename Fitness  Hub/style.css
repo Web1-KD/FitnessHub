@@ -1,0 +1,369 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Times New Roman", Times, serif;
+}
+
+body {
+  background: #111;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+header {
+  background: #000;
+  padding: 15px 50px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: rgb(255, 0, 0);
+}
+
+.logo span {
+  color: #ffffff;
+}
+
+.nav-links{
+  list-style: none;
+  display: flex;
+  gap: 25px;  
+
+}
+
+.nav-links a{
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.nav-links a:hover {
+  color: #f00;
+}
+
+.hero {
+  height: 100vh;
+  background: url(background.png) no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+.hero h1 {
+  font-size: 7rem;
+  background: linear-gradient(180deg, #ff0000, #491c1c, #ff0000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px white;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero h1 span {
+  font-size: 7rem;
+  background: linear-gradient(180deg, #747474, #ffffff, #747474);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px rgb(0, 0, 0);
+  background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  margin: 10px 150px;
+  font-size: 1.3rem;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(180deg, #a1a1a1, #eeeeee, #a1a1a1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn {
+  background: radial-gradient(rgb(238, 91, 91),red);
+  margin-top: 150px;
+  padding: 10px 30px;
+  border: none;
+  color: #000000;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: radial-gradient(red,rgb(238, 91, 91));
+  transform: scale(1.05);
+}
+
+.fade-in{
+  animation: fadeIn 2s ease-in-out
+}
+
+.slide-up{
+  animation: slide-up 2s ease-in-out;
+}
+
+.pulse{
+  animation: pulse 2s infinite;
+}
+
+.zoom-in{
+  animation: zoom-in 1.5s ease forwards;
+}
+
+.float{
+  animation: float 3s ease-in-out infinite;
+}
+
+.glow{
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 10px #f00; }
+  to { box-shadow: 0 0 20px #ff4444; }
+}
+
+section{
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section-title{
+  font-size: 2 rem;
+  margin-bottom: 40px;
+  background: linear-gradient(#ffffff, #ff5353, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke-: 2px #ffffff;
+  background-clip: text;
+  color: transparent;
+}
+
+
+.program-cards, .trainer-cards{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card{
+  background: radial-gradient(#d3d3d3,#f00);
+  color: #000;
+  padding: 20px;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.contact form{
+  max-width: 500px;
+  margin: auto;
+  display:flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input, .contact button {
+  padding: 12px;
+  border: 2px solid rgb(255, 255, 255);
+  border-radius: 8px;
+}
+
+.contact input{
+  background:#333;
+  color: #fff;
+}
+
+.contact input:focus {
+  outline: 2px solid rgb(255, 0, 0);
+}
+
+.contact button {
+  background: radial-gradient(rgb(238, 91, 91),red);
+  color: #000000;
+  font-size: large;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+footer {
+  background: #ffffff;
+  color: #000;
+  padding: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* EXISTING CODE ABOVE */
+
+/* ---------------- RESPONSIVE DESIGN ---------------- */
+
+/* Tablets (Portrait & Landscape) */
+@media (max-width: 1024px) {
+  header {
+    padding: 15px 25px;
+  }
+
+  .hero h1 {
+    font-size: 5rem;
+  }
+
+  .hero h1 span {
+    font-size: 5rem;
+  }
+
+  .hero p {
+    margin: 10px 50px;
+    font-size: 1.1rem;
+  }
+
+  .btn {
+    margin-top: 100px;
+    padding: 10px 25px;
+  }
+}
+
+/* Large Mobile Devices (max-width 768px) */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 0 15px;
+  }
+
+  .hero h1 {
+    font-size: 3.5rem;
+  }
+
+  .hero h1 span {
+    font-size: 3.5rem;
+  }
+
+  .hero p {
+    margin: 10px 20px;
+    font-size: 1rem;
+  }
+
+  .btn {
+    margin-top: 70px;
+  }
+
+  section {
+    padding: 60px 15px;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
+
+/* Small Mobile Devices (max-width 480px) */
+@media (max-width: 480px) {
+  header {
+    padding: 12px 15px;
+  }
+
+  .logo {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .nav-links {
+    gap: 10px;
+    font-size: 0.9rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+    -webkit-text-stroke: 0.5px white;
+  }
+
+  .hero h1 span {
+    font-size: 2.5rem;
+    -webkit-text-stroke: 0.5px black;
+  }
+
+  .hero p {
+    margin: 8px 10px;
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+  }
+
+  section {
+    padding: 40px 10px;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .program-cards, .trainer-cards {
+    grid-template-columns: 1fr;
+  }
+}
